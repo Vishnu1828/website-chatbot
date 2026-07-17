@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Embed smoke test</title>
+    <!-- Deliberately aggressive host styles to prove Shadow DOM isolation. -->
+    <style>
+      * { color: red !important; font-family: "Comic Sans MS" !important; }
+      body { background: #fafafa; padding: 40px; }
+    </style>
+  </head>
+  <body>
+    <h1>Pretend customer website</h1>
+    <p>If isolation works, the chat widget below is NOT red and NOT Comic Sans.</p>
+
+    <!-- Paste this snippet on any real site. For local testing, build the widget
+         (cd widget && npm run build) and serve this folder, or point src at your
+         deployed https URL. data-api points at the running API. -->
+    <script
+      src="./widget/dist/widget.js"
+      data-bot="default"
+      data-color="#4f46e5"
+      data-title="Chat with us"
+      data-api="http://localhost:3001"
+      defer
+    ></script>
+  </body>
+</html>

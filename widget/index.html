@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Widget dev harness</title>
+  </head>
+  <body>
+    <h1 style="font-family: sans-serif">Chatbot widget — dev harness</h1>
+    <p style="font-family: sans-serif; color: #666">
+      The chat bubble should appear bottom-right. It talks to the API at
+      data-api.
+    </p>
+    <!-- Simulates the embed <script>; points at the local API server. -->
+    <script
+      type="module"
+      src="/src/embed.jsx"
+      data-chatbot
+      data-api="http://localhost:3002"
+      data-color="#4f46e5"
+      data-title="Chat with us"
+    ></script>
+  </body>
+</html>
